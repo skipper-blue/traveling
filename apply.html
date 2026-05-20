@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Apply Now | KINTAMANI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="site-loader"><div class="loader-mark"></div></div>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a class="logo" href="index.html"
+          ><span class="logo-mark">K</span><span>KINTAMANI</span></a
+        >
+        <nav class="nav-links">
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a href="jobs.html">Australia Jobs</a
+          ><a href="visa-services.html">Visa Services</a
+          ><a href="success-stories.html">Success Stories</a
+          ><a href="apply.html">Apply Now</a><a href="contact.html">Contact</a
+          ><a href="login.html">Login</a
+          ><a class="btn btn-gold" href="apply.html">Apply Now</a>
+        </nav>
+        <button class="hamburger">Menu</button>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Employment application system</span>
+          <h1>Apply for Australian jobs professionally.</h1>
+          <p class="lead">
+            Complete your KINTAMANI employment profile, upload documents, save a
+            draft, and receive application status updates.
+          </p>
+        </div>
+      </section>
+      <section class="section soft">
+        <div class="container grid grid-2" style="align-items: start">
+          <aside class="card">
+            <span class="eyebrow">Application tracker</span>
+            <h2>72% complete</h2>
+            <div class="progress"><span style="width: 72%"></span></div>
+            <div class="meta-list">
+              <span><strong>Status:</strong> Draft application</span>
+              <span><strong>Auto-save:</strong> Ready</span>
+              <span><strong>Next step:</strong> Document review</span>
+              <span
+                ><strong>Employer response:</strong> Pending submission</span
+              >
+              <span><strong>Interview:</strong> Not scheduled</span>
+            </div>
+            <button
+              class="btn btn-light"
+              type="button"
+              onclick="toast('Draft saved locally for this prototype.')"
+            >
+              Save Draft
+            </button>
+          </aside>
+          <div class="form-shell">
+            <div class="card">
+              <div class="tabs app-steps">
+                <button
+                  class="tab-btn active"
+                  data-tab="step-profile"
+                  type="button"
+                >
+                  1 Profile
+                </button>
+                <button class="tab-btn" data-tab="step-work" type="button">
+                  2 Employment
+                </button>
+                <button class="tab-btn" data-tab="step-docs" type="button">
+                  3 Documents
+                </button>
+              </div>
+              <form class="validated-form form-grid">
+                <div
+                  id="step-profile"
+                  class="tab-panel active form-grid field full"
+                >
+                  <div class="field">
+                    <label>Full Name</label
+                    ><input required placeholder="Your full name" />
+                  </div>
+                  <div class="field">
+                    <label>Passport Number</label
+                    ><input required placeholder="Passport number" />
+                  </div>
+                  <div class="field">
+                    <label>Phone Number</label
+                    ><input
+                      required
+                      placeholder="+61 or international number"
+                    />
+                  </div>
+                  <div class="field">
+                    <label>Email Address</label
+                    ><input
+                      type="email"
+                      required
+                      placeholder="you@example.com"
+                    />
+                  </div>
+                  <div class="field">
+                    <label>Nationality</label
+                    ><input required placeholder="Your nationality" />
+                  </div>
+                  <div class="field">
+                    <label>Education Level</label
+                    ><select required>
+                      <option value="">Select level</option>
+                      <option>High school</option>
+                      <option>Diploma</option>
+                      <option>Degree</option>
+                      <option>Trade certificate</option>
+                    </select>
+                  </div>
+                </div>
+                <div id="step-work" class="tab-panel form-grid field full">
+                  <div class="field full">
+                    <label>Work Experience</label
+                    ><textarea
+                      required
+                      rows="5"
+                      placeholder="Summarize your work background"
+                    ></textarea>
+                  </div>
+                  <div class="field">
+                    <label>Preferred Australian Job</label
+                    ><select required>
+                      <option value="">Select job</option>
+                      <option>Hospitality Jobs</option>
+                      <option>Construction Jobs</option>
+                      <option>Warehouse Jobs</option>
+                      <option>Healthcare Jobs</option>
+                      <option>Driving Jobs</option>
+                      <option>Farm Work</option>
+                      <option>Cleaning Jobs</option>
+                      <option>Factory Jobs</option>
+                      <option>Caregiver Jobs</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label>Preferred Location</label
+                    ><select required>
+                      <option value="">Select location</option>
+                      <option>Sydney</option>
+                      <option>Melbourne</option>
+                      <option>Brisbane</option>
+                      <option>Perth</option>
+                      <option>Adelaide</option>
+                      <option>Regional Australia</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label>Interview Availability</label
+                    ><input type="date" required />
+                  </div>
+                  <div class="field">
+                    <label>Expected Start Date</label
+                    ><input type="date" required />
+                  </div>
+                </div>
+                <div id="step-docs" class="tab-panel form-grid field full">
+                  <div class="field">
+                    <label>Upload Passport</label
+                    ><input
+                      class="file-preview-input"
+                      type="file"
+                      required
+                    /><small class="upload-preview">No file selected</small>
+                  </div>
+                  <div class="field">
+                    <label>Upload CV</label
+                    ><input
+                      class="file-preview-input"
+                      type="file"
+                      required
+                    /><small class="upload-preview">No file selected</small>
+                  </div>
+                  <div class="field">
+                    <label>Upload Certificates</label
+                    ><input
+                      class="file-preview-input"
+                      type="file"
+                      required
+                    /><small class="upload-preview">No file selected</small>
+                  </div>
+                  <div class="field full doc-upload">
+                    <strong>Drag & drop upload area</strong>
+                    <p>
+                      Use the file fields above to attach passport, CV, and
+                      certificates for consultant review.
+                    </p>
+                  </div>
+                </div>
+                <div class="field full">
+                  <button class="btn btn-primary" type="submit">
+                    Submit Australian Application
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="modal-backdrop">
+      <div class="modal">
+        <h2>Application submitted</h2>
+        <p>
+          Your KINTAMANI profile is ready for document review. You will receive
+          employer response, interview, approval, or rejection notifications in
+          the client dashboard.
+        </p>
+        <a class="btn btn-primary" href="dashboard.html">Open Dashboard</a>
+        <button class="btn btn-light modal-close">Close</button>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="container copyright">
+        <span>(c) 2026 KINTAMANI.</span>
+        <span>Australia employment applications, professionally managed.</span>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

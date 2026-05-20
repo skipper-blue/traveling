@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Client Dashboard | KINTAMANI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+  </head>
+  <body>
+    <div class="app-layout">
+      <aside class="sidebar">
+        <a class="logo" href="index.html"
+          ><span class="logo-mark">K</span><span>KINTAMANI</span></a
+        >
+        <nav class="side-nav">
+          <a class="active" href="dashboard.html"> Dashboard</a
+          ><a href="tracking.html"> My Applications</a
+          ><a href="#documents"> Documents</a
+          ><a href="payments.html"> Payments</a><a href="#messages"> Messages</a
+          ><a href="#appointments"> Appointments</a
+          ><a href="#notifications"> Notifications</a
+          ><a href="#settings"> Settings</a><a href="login.html"> Logout</a>
+        </nav>
+      </aside>
+      <main class="app-main">
+        <header class="topbar">
+          <button class="sidebar-toggle">Menu</button
+          ><strong>Hello, Amina</strong>
+          <div><button class="theme-toggle">Theme</button></div>
+        </header>
+        <section class="dash-content">
+          <div class="dash-hero">
+            <span class="eyebrow">Client portal</span>
+            <h1>Your Australia visa journey at a glance.</h1>
+            <p>
+              Track applications, upload documents, view receipts, chat with
+              staff, and manage appointments.
+            </p>
+          </div>
+          <div class="stat-grid">
+            <article class="card mini-stat">
+              <div>
+                <p>Application</p>
+                <strong>74%</strong>
+              </div>
+              <span class="icon">AP</span>
+            </article>
+            <article class="card mini-stat">
+              <div>
+                <p>Documents</p>
+                <strong>12</strong>
+              </div>
+              <span class="icon">AP</span>
+            </article>
+            <article class="card mini-stat">
+              <div>
+                <p>Payments</p>
+                <strong>A$650</strong>
+              </div>
+              <span class="icon">AP</span>
+            </article>
+            <article class="card mini-stat">
+              <div>
+                <p>Messages</p>
+                <strong>5</strong>
+              </div>
+              <span class="icon">AP</span>
+            </article>
+          </div>
+          <div class="card">
+            <h2>Work Visa Progress</h2>
+            <div class="progress-steps">
+              <div class="progress-step done"><span></span>Registered</div>
+              <div class="progress-step done"><span></span>Documents</div>
+              <div class="progress-step done"><span></span>Interview</div>
+              <div class="progress-step"><span>4</span>Visa Review</div>
+              <div class="progress-step"><span>5</span>Flight</div>
+            </div>
+          </div>
+          <div class="dash-grid" style="margin-top: 22px">
+            <section class="card">
+              <h2>Application Trend</h2>
+              <canvas class="chart" id="applicationChart"></canvas>
+            </section>
+            <section class="card" id="documents">
+              <h2>Document Upload</h2>
+              <div class="doc-upload">
+                <span class="icon" style="margin: 0 auto 12px"></span>
+                <p>
+                  Upload passport, CV, certificates, police clearance, and
+                  medical files.
+                </p>
+                <button
+                  class="btn btn-primary"
+                  onclick="toast('Document upload queued in this prototype.')"
+                >
+                  Upload Documents
+                </button>
+              </div>
+            </section>
+          </div>
+          <div class="dash-grid" style="margin-top: 22px">
+            <section class="card" id="messages">
+              <h2>Agency Chat</h2>
+              <div class="message-list">
+                <div class="message">
+                  <span class="avatar">CO</span>
+                  <div>
+                    <strong>Consultant Olivia</strong>
+                    <p>Your UK employer interview is confirmed for Friday.</p>
+                  </div>
+                </div>
+                <div class="message">
+                  <span class="avatar">GP</span>
+                  <div>
+                    <strong>KINTAMANI</strong>
+                    <p>Police clearance uploaded successfully.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="card" id="appointments">
+              <h2>Appointments</h2>
+              <div class="meta-list">
+                <span><strong>May 22:</strong> Embassy form review</span
+                ><span><strong>May 24:</strong> Employer interview</span
+                ><span><strong>May 29:</strong> Payment milestone review</span>
+              </div>
+              <button class="btn btn-light">Download Contract</button>
+            </section>
+          </div>
+          <section class="card" style="margin-top: 22px">
+            <h2>Recent Payments</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Service</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>May 12, 2026</td>
+                    <td>Visa Processing</td>
+                    <td>A$650</td>
+                    <td><span class="badge green">Paid</span></td>
+                  </tr>
+                  <tr>
+                    <td>May 19, 2026</td>
+                    <td>Recruitment Support</td>
+                    <td>A$420</td>
+                    <td><span class="badge gold">Pending</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

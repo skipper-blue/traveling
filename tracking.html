@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Application Tracking | KINTAMANI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+  </head>
+  <body>
+    <div class="site-loader"><div class="loader-mark"></div></div>
+    <header class="navbar scrolled">
+      <div class="container nav-inner">
+        <a class="logo" href="index.html"
+          ><span class="logo-mark">K</span><span>KINTAMANI</span></a
+        >
+        <nav class="nav-links">
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a href="jobs.html">Australia Jobs</a
+          ><a href="visa-services.html">Visa Services</a
+          ><a href="success-stories.html">Success Stories</a
+          ><a href="contact.html">Contact</a><a href="login.html">Login</a
+          ><a class="btn btn-gold" href="apply.html">Apply Now</a>
+        </nav>
+        <button class="hamburger">Menu</button>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Tracking</span>
+          <h1>Track your application journey.</h1>
+          <p class="lead">
+            Enter a reference code or view the sample process below.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="card">
+            <form
+              class="hero-search"
+              style="max-width: none; margin: 0 0 24px; padding: 0"
+            >
+              <input
+                placeholder="Application reference, e.g. GPV-2026-0142"
+              /><select>
+                <option>Work Visa</option>
+                <option>Job Matching</option></select
+              ><button
+                class="btn btn-primary"
+                type="button"
+                onclick="toast('Sample tracking record loaded.')"
+              >
+                Track
+              </button>
+            </form>
+            <div class="progress-steps">
+              <div class="progress-step done"><span></span>Registered</div>
+              <div class="progress-step done"><span></span>Documents</div>
+              <div class="progress-step done"><span></span>Interview</div>
+              <div class="progress-step"><span>4</span>Visa Review</div>
+              <div class="progress-step"><span>5</span>Flight</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container copyright">
+        <span>(c) 2026 KINTAMANI.</span
+        ><span>Application visibility from day one.</span>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

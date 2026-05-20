@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login | KINTAMANI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-visual">
+        <div>
+          <a class="logo" href="index.html"
+            ><span class="logo-mark">K</span><span>KINTAMANI</span></a
+          >
+          <h1>Welcome back to your Australia journey.</h1>
+          <p>
+            Track applications, payments, documents, messages, and appointments
+            from one premium portal.
+          </p>
+        </div>
+      </section>
+      <section class="auth-panel">
+        <div class="auth-card card glass">
+          <h2>Client Login</h2>
+          <form class="validated-form">
+            <div class="field">
+              <label>Email</label><input type="email" required />
+            </div>
+            <div class="field">
+              <label>Password</label>
+              <div class="password-wrap">
+                <input type="password" required /><button
+                  type="button"
+                  class="toggle-password"
+                >
+                  Show
+                </button>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Login</button>
+            <div class="social-row">
+              <button class="btn btn-light" type="button">Google</button
+              ><button class="btn btn-light" type="button">LinkedIn</button>
+            </div>
+            <p>
+              New here?
+              <a href="register.html"><strong>Create an account</strong></a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <div class="modal-backdrop">
+      <div class="modal">
+        <h2>Demo login</h2>
+        <p>This static prototype would route clients into the dashboard.</p>
+        <a class="btn btn-primary" href="dashboard.html">Open Dashboard</a>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

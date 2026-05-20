@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin Dashboard | KINTAMANI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <div class="app-layout admin-layout">
+      <aside class="sidebar">
+        <a class="logo" href="index.html"
+          ><span class="logo-mark">K</span><span>KINTAMANI Admin</span></a
+        >
+        <nav class="side-nav">
+          <a class="active" href="admin.html"> Overview</a
+          ><a href="#users"> Users</a><a href="#applications"> Applications</a
+          ><a href="#documents"> Documents</a><a href="#payments"> Payments</a
+          ><a href="#countries"> Australia</a><a href="#jobs"> Post Jobs</a
+          ><a href="#analytics"> Analytics</a><a href="index.html"> Logout</a>
+        </nav>
+      </aside>
+      <main class="app-main">
+        <header class="topbar">
+          <button class="sidebar-toggle">Menu</button
+          ><strong>Admin Dashboard</strong>
+          <div><button class="theme-toggle">Theme</button></div>
+        </header>
+        <section class="dash-content">
+          <div class="dash-hero">
+            <span class="eyebrow">Operations command center</span>
+            <h1>Manage applications with clarity.</h1>
+            <p>
+              Approve files, track payments, review documents, post jobs, and
+              monitor country performance.
+            </p>
+          </div>
+          <div class="admin-kpis">
+            <article class="card mini-stat">
+              <div>
+                <p>Applications</p>
+                <strong>428</strong>
+              </div>
+              <span class="icon">AP</span>
+            </article>
+            <article class="card mini-stat">
+              <div>
+                <p>Approvals</p>
+                <strong>184</strong>
+              </div>
+              <span class="icon">AP</span>
+            </article>
+            <article class="card mini-stat">
+              <div>
+                <p>Revenue</p>
+                <strong>A$84k</strong>
+              </div>
+              <span class="icon">AP</span>
+            </article>
+            <article class="card mini-stat">
+              <div>
+                <p>Open Jobs</p>
+                <strong>76</strong>
+              </div>
+              <span class="icon">AP</span>
+            </article>
+          </div>
+          <section class="card" id="applications">
+            <div class="admin-actions">
+              <h2>Applications</h2>
+              <div>
+                <input
+                  class="admin-search search-input"
+                  placeholder="Search applicants"
+                /><select class="filter-select">
+                  <option>All statuses</option>
+                  <option>Pending</option>
+                  <option>Approved</option>
+                  <option>Rejected</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Applicant</th>
+                    <th>Australian Location</th>
+                    <th>Role</th>
+                    <th>Payment</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Amina M.</td>
+                    <td>Sydney</td>
+                    <td>Healthcare</td>
+                    <td><span class="badge green">Paid</span></td>
+                    <td><span class="badge gold">Review</span></td>
+                    <td>
+                      <button
+                        class="btn btn-light"
+                        data-admin-action="approved"
+                      >
+                        Approve
+                      </button>
+                      <button
+                        class="btn btn-light"
+                        data-admin-action="rejected"
+                      >
+                        Reject
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>James K.</td>
+                    <td>Melbourne</td>
+                    <td>Warehouse</td>
+                    <td><span class="badge green">Paid</span></td>
+                    <td><span class="badge">Interview</span></td>
+                    <td>
+                      <button
+                        class="btn btn-light"
+                        data-admin-action="approved"
+                      >
+                        Approve
+                      </button>
+                      <button
+                        class="btn btn-light"
+                        data-admin-action="rejected"
+                      >
+                        Reject
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Sarah N.</td>
+                    <td>Brisbane</td>
+                    <td>Hospitality</td>
+                    <td><span class="badge gold">Pending</span></td>
+                    <td><span class="badge">Docs</span></td>
+                    <td>
+                      <button
+                        class="btn btn-light"
+                        data-admin-action="approved"
+                      >
+                        Approve
+                      </button>
+                      <button
+                        class="btn btn-light"
+                        data-admin-action="rejected"
+                      >
+                        Reject
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <div class="split-admin" style="margin-top: 22px">
+            <section class="card" id="analytics">
+              <h2>Visa Request Trend</h2>
+              <canvas class="chart" id="applicationChart"></canvas>
+            </section>
+            <section class="card">
+              <h2>Payment Analytics</h2>
+              <canvas class="chart" id="paymentChart"></canvas>
+            </section>
+          </div>
+          <div class="split-admin" style="margin-top: 22px">
+            <section class="card" id="jobs">
+              <h2>Post Job</h2>
+              <form class="validated-form form-grid">
+                <div class="field">
+                  <label>Job title</label><input required />
+                </div>
+                <div class="field">
+                  <label>Australian location</label
+                  ><select required>
+                    <option value="">Select</option>
+                    <option>Sydney</option>
+                    <option>Melbourne</option>
+                    <option>Brisbane</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label>Description</label
+                  ><textarea required rows="4"></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit">
+                  Publish Job
+                </button>
+              </form>
+            </section>
+            <section class="card">
+              <h2>Notifications</h2>
+              <div class="notice-stack">
+                <div class="notice">12 new documents awaiting review.</div>
+                <div class="notice">4 interview slots need confirmation.</div>
+                <div class="notice">
+                  Brisbane construction campaign reached 82% capacity.
+                </div>
+              </div>
+              <button
+                class="btn btn-primary"
+                style="margin-top: 16px"
+                onclick="toast('Notification sent to selected clients.')"
+              >
+                Send Notification
+              </button>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div class="modal-backdrop">
+      <div class="modal">
+        <h2>Record saved</h2>
+        <p>The admin action has been applied in this static prototype.</p>
+        <button class="btn btn-primary modal-close">Close</button>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/admin.js"></script>
+  </body>
+</html>

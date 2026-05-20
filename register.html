@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Register | KINTAMANI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-visual">
+        <div>
+          <a class="logo" href="index.html"
+            ><span class="logo-mark">K</span><span>KINTAMANI</span></a
+          >
+          <h1>Create your Australia work profile.</h1>
+          <p>
+            Start a secure account for job matching, document uploads, and
+            application tracking.
+          </p>
+        </div>
+      </section>
+      <section class="auth-panel">
+        <div class="auth-card card glass">
+          <h2>Register</h2>
+          <form class="validated-form">
+            <div class="field"><label>Full name</label><input required /></div>
+            <div class="field">
+              <label>Email</label><input type="email" required />
+            </div>
+            <div class="field"><label>Phone</label><input required /></div>
+            <div class="field">
+              <label>Password</label>
+              <div class="password-wrap">
+                <input type="password" required /><button
+                  type="button"
+                  class="toggle-password"
+                >
+                  Show
+                </button>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">
+              Create Account
+            </button>
+            <p>
+              Already registered?
+              <a href="login.html"><strong>Login</strong></a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <div class="modal-backdrop">
+      <div class="modal">
+        <h2>Account created</h2>
+        <p>Your demo profile is ready.</p>
+        <a class="btn btn-primary" href="dashboard.html">Open Dashboard</a>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
